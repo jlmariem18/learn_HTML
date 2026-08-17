@@ -1,0 +1,53 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<style>
+.container{
+ border: 2px solid red;
+ padding: 5px;
+ display: grid;
+ height:400px;
+ row-gap:30px;
+ column-gap:10px;
+ grid-template-columns:
+ [first] 1fr
+ [second] 1fr
+ [third] 4fr
+ [fourth] 1fr
+ [fifth] 1fr
+ [last] ;
+ 
+ grid-template-rows:
+ [row1-start] 1fr
+ [row2-start] 2fr
+ [row3-start] 3fr
+[row4-start] ;
+}
+.items{
+ border:  2px solid black;
+}
+.item-a {
+  grid-column-start:2  ;
+  grid-column-end: fifth;
+  grid-row-start: row1-start;
+  grid-row-end: 3;
+}
+ 
+</style>
+</head>
+<body>
+<div class="container">
+<div class="items item-a">item-a</div>
+ <div class="items item-b">item-b</div>
+ 
+ 
+ 
+  
+ 
+   
+ 
+</div>
+
+</body>
+</html>
+

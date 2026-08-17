@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <body>
+        <input type ="number" onchange="calculersomme() " id="nb1" placeholder ="enter a number">
+        <input type="number"  onchange="calculersomme()" id="nb2" placeholder ="enter a number">
+        <span id="result"></span> 
+        <script>
+            function calculersomme() {
+                let a =Number(document.getElementById("nb1").value);
+                let b = Number(document.getElementById("nb2").value);
+                let result=document.getElementById("result")
+                result=Number(nb1)+parseInt(nb2)
+                result.innerHTML=Number(nb1)+parseInt(nb2)
+            }
+        </script>
+    </body>
+</html>

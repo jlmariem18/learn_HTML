@@ -1,0 +1,88 @@
+body{
+    font-size: 16px;
+    background:rgb(231, 217, 217);
+}
+h1{
+    text-align: center;
+}
+img{
+    margin: 1px;
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+}
+.card{
+    width: 200px;
+    border-radius: 20px;
+    background-color: white;
+    padding: 40px 20px ;
+    margin:40px auto ;
+    transition: 0.5s;
+     
+}
+.card:hover{
+    transform: translateY(-5px);
+    color: blanchedalmond;
+    background-color:rosybrown;
+    box-shadow: 20px 10px 10px rosybrown;
+}
+h2{
+    text-align: center;
+
+}
+.description{
+    text-align: center; 
+    font-weight:bold ;
+    color:#555; 
+}
+.price{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    color: rgb(138, 119, 14);
+
+}
+button{
+    margin-left: 50px;
+    background-color: rgb(226, 198, 198);
+    color: rgb(75, 50, 17);
+    border-color: rosybrown;
+    border-radius: 10px;
+    padding: 10px 15px ;
+    font-weight: bold;
+}
+.image-container{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 50%;
+
+}
+.image-container img{
+    width: 100%;
+    height: 100%;
+
+
+}
+.image-container:hover .overlay {
+     
+    opacity: 1 ;
+
+}
+.overlay{
+    top: 0;
+    left: 0;
+    position: absolute;
+    border-radius: 50%;
+    width:  100%;
+    height:100%;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: opacity 0.3s;
+    color: white;
+    text-align: center;
+}
+

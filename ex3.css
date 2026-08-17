@@ -1,0 +1,163 @@
+* { 
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body { 
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+}
+.logo{
+    font-weight: bold;
+    font-size: 22px;
+}
+.navbar{
+    display: flex;
+    background-color:#0d6efd;
+    color: white;
+    justify-content: space-between;
+    padding: 15px;
+    box-shadow: 0 6px  1px rgb(144, 138, 138);
+
+}
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 25px;
+}
+.nav-links li:hover{
+    color:#ffc107 ;
+}
+.filter{
+    font-weight: bold;
+    padding: 10px;
+
+}
+.main-container{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+.sidebar h3{
+    color: #333;
+    margin-bottom: 10px;
+}
+.sidebar{
+    flex: 1;
+    background-color: white;
+    border-radius: 5px; 
+    max-width: 220px;
+
+    margin-bottom: 20px;
+}
+.products{
+    flex:3; 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}    
+.product {
+    flex: 1 1 250px;
+    width:350px;
+    padding: 15px;
+    background-color: white;  
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0, 0, 0, .15);  
+}
+.product:hover {
+    transform: translateY(-5px);
+}
+.image-container{
+    position: relative;
+    overflow: hidden;
+}
+.product h4{
+    font-weight: bold;
+}
+.product p {
+    font-weight: bold;
+    color: #0d6efd;
+}
+.image-container img{
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+.overlay{
+    position: absolute;
+    inset: 0;
+    color: white;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    opacity: 0;
+    transition: .4s;
+    background: rgba(0, 0, 0, .6);
+}
+select{
+    padding: 6px;
+    font-size: 15px;
+    border-radius: 6px;
+}
+select:hover{
+    border-color: #0d6efd;
+    outline: none;
+}
+h3{
+    padding:5px;   
+}
+.image-container{
+    border-radius: 20px;
+}
+input[type="range"]{
+    accent-color:rgb(127, 67, 153);
+} 
+h2{
+    color: #0d6efd;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.reviews{
+    text-align: center;
+    padding: 40px 30px ;
+}
+.reviews-container{
+    display: flex;
+    gap:10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.review-card{
+    width: 350px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px #9c9c99;
+}
+.reviewer-name{
+    font-weight: bold;  
+}
+.review-text{
+    color:grey;
+    font-weight: bold;
+    font-style: italic;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+.footer{
+    background-color:blue  ; 
+    display: flex;
+}
+.footer-container h4{
+    color: white;
+    font-weight: bold;
+}
+.footer-container p {
+    color: white;
+}
+.footer-section ul{
+    color: white;
+}

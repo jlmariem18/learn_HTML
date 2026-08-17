@@ -1,0 +1,64 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<style>
+.container{
+ border: 2px solid red;
+ padding: 5px;
+ display: grid;
+ height:400px;
+ row-gap:30px;
+ column-gap:10px;
+ grid-template-columns:
+ [first] 1fr
+ [second] 1fr
+ [third] 4fr
+ [fourth] 1fr
+ [fifth] 1fr
+ [last] ;
+ 
+ grid-template-rows:
+ [row1-start] 1fr
+ [row2-start] 1fr
+ [row3-start] 3fr
+[row4-start] ;
+}
+.items{
+ border:  2px solid black;
+}
+.item-b {
+background-color:blue;
+  grid-column-start:first  ;
+  grid-column-end: 4;
+  grid-row-start: row2-start;
+  grid-row-end: row4-start;
+}
+.item-a{
+    grid-column-start: third;
+    grid-column-end: fourth;
+    grid-row-start: row1-start;
+    grid-row-end: row2-start;
+    justify-self: center;
+}
+
+ 
+ 
+</style>
+</head>
+<body>
+<div class="container">
+ <div class="items item-b">item-b</div>
+ <div class="items item-a">item-a</div>
+ 
+ 
+ 
+ 
+  
+ 
+   
+ 
+</div>
+
+</body>
+</html>
+
